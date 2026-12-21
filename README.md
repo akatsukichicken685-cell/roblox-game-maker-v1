@@ -1,28 +1,28 @@
 # Roblox Game Maker v1
 
-Satu skill untuk membuat game Roblox dari ide sampai rilis. Menggabungkan empat skill jadi satu pintu masuk.
+One skill for making a Roblox game from idea to launch. It merges four skills into a single entry point.
 
-Dikompilasi oleh **s4tr1x** · Discord: **[LINK DISCORD, isi nanti]**
+Compiled by **s4tr1x** · Discord: **[DISCORD LINK, to be added]**
 
-## Isi
+## What's inside
 
-| Modul | Fungsi |
+| Module | Purpose |
 |---|---|
-| `modules/roblox-game-pipeline` | Alur lengkap: konsep, desain dan ekonomi, dunia, model, sistem, UI, VFX, audio, QA, rilis, live ops |
-| `modules/studify` | Membangun di Studio dengan gaya stud (plastik berbintil) |
-| `modules/roblox-ui-maker` | UI/GUI: dibuat di HTML dulu, lalu diimpor jadi ScreenGui |
-| `modules/roblox-vfx` | Efek partikel: hit, slash, ledakan, spell, aura, beam, camera shake |
+| `modules/roblox-game-pipeline` | The full workflow: concept, design and economy, world, models, systems, UI, VFX, audio, QA, launch, live ops |
+| `modules/studify` | Building in Studio in stud style (studded plastic bricks) |
+| `modules/roblox-ui-maker` | Game UI: designed in HTML first, then imported as a ScreenGui |
+| `modules/roblox-vfx` | Particle effects: hits, slashes, explosions, spells, auras, beams, camera shake |
 
-Setiap modul punya `MODULE.md` sebagai titik awal, plus `references/`, `scripts/`, dan `templates/` sendiri.
+Each module has a `MODULE.md` as its starting point, plus its own `references/`, `scripts/` and `templates/`.
 
-## Struktur repo
+## Repo structure
 
 ```
-SKILL.md          router skill (pintu masuk)
+SKILL.md          skill router (entry point)
 README.md
 CREDITS.md
 LICENSE
-LICENSES/         lisensi MIT asli
+LICENSES/         original MIT licenses
 modules/
   roblox-game-pipeline/
   studify/
@@ -30,30 +30,30 @@ modules/
   roblox-vfx/
 ```
 
-## Cara pakai
+## How to use
 
-**Opsi A, clone langsung sebagai skill (paling mudah)**
+**Option A: clone it as a skill (easiest)**
 ```
-git clone https://github.com/akatsukichicken685-cell/roblox-game-maker-v1 <folder-skills>/roblox-game-maker-v1
+git clone https://github.com/akatsukichicken685-cell/roblox-game-maker-v1 <skills-folder>/roblox-game-maker-v1
 ```
-Lalu minta Claude hal seperti "buatkan game simulator Roblox" atau "buatkan UI shop". Skill akan memilih modul yang tepat.
+Then ask Claude for things like "make a Roblox simulator game" or "build a shop UI". The skill picks the right module.
 
-**Opsi B, hanya `SKILL.md`**
-Pasang `SKILL.md` saja sebagai skill. Saat dipakai, skill akan meng-clone repo ini sendiri untuk mengambil referensinya.
+**Option B: `SKILL.md` only**
+Install just `SKILL.md` as a skill. When it runs, it clones this repo on its own to fetch the references.
 
-## Kebutuhan alat (tergantung modul)
+## Tool requirements (depends on the module)
 
-- python3 (PIL, numpy), node 22+, Google Chrome (UI maker)
-- Server MCP Roblox Studio yang bisa menjalankan Luau dan mengimpor `.rbxmx` (ditulis untuk MCP `robloxstudio`)
-- Blender MCP, ffmpeg (opsional, untuk VFX)
+- python3 (PIL, numpy), Node 22+, Google Chrome (UI maker)
+- A Roblox Studio MCP server that can run Luau and import `.rbxmx` files (written for the `robloxstudio` MCP)
+- Blender MCP and ffmpeg (optional, for VFX)
 
-Tiap modul menjelaskan kebutuhannya sendiri di `MODULE.md`.
+Each module lists its own requirements in `MODULE.md`.
 
-## Credit dan lisensi
+## Credits and license
 
-Dikompilasi dan digabung oleh **s4tr1x**. Keempat modul adalah karya aslinya masing-masing, berlisensi MIT:
+Compiled and merged by **s4tr1x**. The four modules are the original works of their authors, all MIT licensed:
 
-- RoClicks (roclicks.gg): pipeline, studify, ui-maker, vfx
-- VFX diadaptasi dari `roblox-animation-vfx` milik Roqer (github.com/S4US/Roqer) oleh TabooHarmony
+- RoClicks (roclicks.gg): pipeline, studify, UI maker, VFX
+- The VFX module is adapted from `roblox-animation-vfx` by Roqer (github.com/S4US/Roqer), by TabooHarmony
 
-Catatan hak cipta asli wajib tetap ikut di setiap salinan. Lihat `CREDITS.md`, `LICENSE`, dan `LICENSES/`.
+The original copyright notices must stay with every copy. See `CREDITS.md`, `LICENSE` and `LICENSES/`.
