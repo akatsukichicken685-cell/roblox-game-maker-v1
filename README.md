@@ -20,7 +20,6 @@ Each module has a `MODULE.md` as its starting point, plus its own `references/`,
 ```
 SKILL.md          skill router (entry point)
 README.md
-CREDITS.md
 LICENSE
 LICENSES/         original MIT licenses
 modules/
@@ -53,7 +52,4 @@ Each module lists its own requirements in `MODULE.md`.
 
 Compiled and merged by **s4tr1x**. The four modules are the original works of their authors, all MIT licensed:
 
-- RoClicks (roclicks.gg): pipeline, studify, UI maker, VFX
-- The VFX module is adapted from `roblox-animation-vfx` by Roqer (github.com/S4US/Roqer), by TabooHarmony
-
-The original copyright notices must stay with every copy. See `CREDITS.md`, `LICENSE` and `LICENSES/`.
+The original copyright notices must stay with every copy. See `LICENSE` and `LICENSES/`.
